@@ -1,0 +1,15 @@
+{
+  "name": "edumate-filehouse",
+  "compatibility_date": "2026-12-26",
+  "assets": {
+    "directory": "./site",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "routes": [
+    {
+      "pattern": "file.edumatecenter.com/*",
+      "zone_name": "edumatecenter.com"
+    }
+  ]
+}
